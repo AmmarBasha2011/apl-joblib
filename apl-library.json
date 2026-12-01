@@ -1,0 +1,20 @@
+{
+  "name": "joblib",
+  "package": "joblib",
+  "version": "1.0.0",
+  "title": "مكتبة joblib — الحفظ والتوازي للغة APL",
+  "description": "الحفظ والتوازي. كلمات عربية للغة APL تلف حزمة joblib.",
+  "entry": "joblib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "joblib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "joblib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-joblib"
+}
